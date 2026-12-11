@@ -5,7 +5,7 @@ If you want to live a happy life, tie it to a goal, not to people or things. - A
 ------------------------------------------------------------------------------------------------
 
 * 🌍  I'm based in UB
-* 🖥️  See my portfolio at [http://portfolio-indol-one-62.vercel.app/](http://portfolio-indol-one-62.vercel.app/)
+* 🖥️  See my portfolio at [http://portfolio-indol-one-62.vercel.app/](https://portfolio-cqcn.vercel.app/)
 * ✉️  You can contact me at [batmandal17@gmail.com](mailto:batmandal17@gmail.com)
 * 🧠  I'm learning everything
 ### Skills 
